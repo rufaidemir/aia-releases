@@ -1,3 +1,5 @@
-# AIA Releases
+# AIA
 
-AIA masaüstü uygulamasının dağıtım/güncelleme kaynağı (yalnız derlenmiş installer; kaynak kod ayrı private repoda).
+AIA — Akıllı Yönetici Asistanı.
+
+Kurulum dosyası için **Releases** bölümüne bakın.
